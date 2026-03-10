@@ -1,0 +1,10 @@
+[project]
+name = "v2"
+version = "0.1.0"
+description = "Real-Time Hyperlocal Search Ranking System"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+]

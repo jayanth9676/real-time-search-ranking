@@ -1,0 +1,412 @@
+[
+  {
+    "query": "chiken biryni",
+    "target_entity": "[DISH] Chicken biryani",
+    "expected_keyword": "chicken biryani"
+  },
+  {
+    "query": "paneer butter masala",
+    "target_entity": "[DISH] Paneer Butter Masala",
+    "expected_keyword": "paneer butter masala"
+  },
+  {
+    "query": "pizza",
+    "target_entity": "[DISH] Margherita Pizza",
+    "expected_keyword": "pizza"
+  },
+  {
+    "query": "biryani",
+    "target_entity": "[DISH] Thalassery Chicken Dum Biryani [Serves 1]",
+    "expected_keyword": "biryani"
+  },
+  {
+    "query": "dosa",
+    "target_entity": "[DISH] Rava Dosa",
+    "expected_keyword": "dosa"
+  },
+  {
+    "query": "idli",
+    "target_entity": "[DISH] Stuffed Idli",
+    "expected_keyword": "idli"
+  },
+  {
+    "query": "paratha",
+    "target_entity": "[DISH] Paratha",
+    "expected_keyword": "paratha"
+  },
+  {
+    "query": "burger",
+    "target_entity": "[DISH] Gold Edition - Chicken Zinger Burger & Fries",
+    "expected_keyword": "burger"
+  },
+  {
+    "query": "pasta",
+    "target_entity": "[DISH] Spicy Schezwan Pasta Chicken",
+    "expected_keyword": "pasta"
+  },
+  {
+    "query": "salad",
+    "target_entity": "[DISH] Green Salad",
+    "expected_keyword": "salad"
+  },
+  {
+    "query": "soup",
+    "target_entity": "[DISH] Tomato Soup",
+    "expected_keyword": "soup"
+  },
+  {
+    "query": "noodles",
+    "target_entity": "[DISH] Veg Noodles",
+    "expected_keyword": "noodles"
+  },
+  {
+    "query": "rice",
+    "target_entity": "[DISH] Palak Rice",
+    "expected_keyword": "rice"
+  },
+  {
+    "query": "chinese",
+    "target_entity": "[DISH] Veg Chinese Fried Rice - Half (500 ml).",
+    "expected_keyword": "chinese"
+  },
+  {
+    "query": "italian",
+    "target_entity": "[DISH] Italian Cheese Garlic Bread",
+    "expected_keyword": "italian"
+  },
+  {
+    "query": "north indian",
+    "target_entity": "[DISH] North Indian Meals",
+    "expected_keyword": "north indian"
+  },
+  {
+    "query": "south indian",
+    "target_entity": "[DISH] South Indian Meals",
+    "expected_keyword": "south indian"
+  },
+  {
+    "query": "chikan birani",
+    "target_entity": "[DISH] Chicken biryani",
+    "expected_keyword": "chicken biryani"
+  },
+  {
+    "query": "naan roti",
+    "target_entity": "[CATEGORY] Naan Roti",
+    "expected_keyword": "naan roti"
+  },
+  {
+    "query": "pyaaz pakoda",
+    "target_entity": "[DISH] Onion Pakoda",
+    "expected_keyword": "onion pakoda"
+  },
+  {
+    "query": "mithai",
+    "target_entity": "[DISH] Ghee And Khova Assorted Sweets",
+    "expected_keyword": "sweets"
+  },
+  {
+    "query": "butter chicken",
+    "target_entity": "[DISH] Good'ol Butter Chicken Rice Bowl",
+    "expected_keyword": "butter chicken"
+  },
+  {
+    "query": "chicken tikka",
+    "target_entity": "[DISH] Chicken Tikka",
+    "expected_keyword": "chicken tikka"
+  },
+  {
+    "query": "paneer gravy",
+    "target_entity": "[DISH] Chilli Paneer Gravy Bowl With Choice Of Rice And Noodles",
+    "expected_keyword": "paneer gravy"
+  },
+  {
+    "query": "dal makhani",
+    "target_entity": "[DISH] Dal Makhani Rice Bowl",
+    "expected_keyword": "dal makhani"
+  },
+  {
+    "query": "want chicken biryani",
+    "target_entity": "[DISH] Thalassery Chicken Dum Biryani [Serves 1]",
+    "expected_keyword": "biryani"
+  },
+  {
+    "query": "order pizza",
+    "target_entity": "[DISH] Margherita Pizza",
+    "expected_keyword": "pizza"
+  },
+  {
+    "query": "healthy food",
+    "target_entity": "[DISH] Green Salad",
+    "expected_keyword": "salad"
+  },
+  {
+    "query": "jain thali",
+    "target_entity": "[DISH] Jain thali without onion garlic",
+    "expected_keyword": "jain thali"
+  },
+  {
+    "query": "dhum biryani",
+    "target_entity": "[DISH] Thalassery Chicken Dum Biryani [Serves 1]",
+    "expected_keyword": "biryani"
+  },
+  {
+    "query": "tandoor chicken",
+    "target_entity": "[DISH] Indian Tandoori Chicken Roll",
+    "expected_keyword": "tandoori chicken"
+  },
+  {
+    "query": "chaat papdi",
+    "target_entity": "[DISH] Creamy Aloo-Tikki Dahi Chaat",
+    "expected_keyword": "chaat"
+  },
+  {
+    "query": "mutton korma",
+    "target_entity": "[DISH] Mutton Korma",
+    "expected_keyword": "mutton korma"
+  },
+  {
+    "query": "fish fry",
+    "target_entity": "[DISH] Fish Fry",
+    "expected_keyword": "fish fry"
+  },
+  {
+    "query": "prawns curry",
+    "target_entity": "[DISH] Prawns Chilly",
+    "expected_keyword": "prawns"
+  },
+  {
+    "query": "bhook lagi hai",
+    "target_entity": "[DISH] Hungry Panda special combo",
+    "expected_keyword": "hungry"
+  },
+  {
+    "query": "kuch spicy",
+    "target_entity": "[DISH] Spicy potato chips [500 gms]",
+    "expected_keyword": "spicy"
+  },
+  {
+    "query": "less oily",
+    "target_entity": "[DISH] Cheesy Spicy Delight",
+    "expected_keyword": "light"
+  },
+  {
+    "query": "something sweet",
+    "target_entity": "[DISH] Red Velvet Dessert Jar",
+    "expected_keyword": "dessert"
+  },
+  {
+    "query": "quick lunch",
+    "target_entity": "[DISH] Lunch Box - Al Pesto Genovese Pasta",
+    "expected_keyword": "lunch"
+  },
+  {
+    "query": "party food",
+    "target_entity": "[DISH] Kids Birthday Pizza Party with Chocolate Cake (pack of 10)",
+    "expected_keyword": "party"
+  },
+  {
+    "query": "late night",
+    "target_entity": "[DISH] Night Owl Roll combo",
+    "expected_keyword": "night"
+  },
+  {
+    "query": "hyderabadi chicken dum biryani",
+    "target_entity": "[DISH] Half Hyderabadi Chicken Dum Biryani",
+    "expected_keyword": "hyderabadi chicken dum biryani"
+  },
+  {
+    "query": "paneer butter masala",
+    "target_entity": "[DISH] Paneer Butter Masala",
+    "expected_keyword": "paneer butter masala"
+  },
+  {
+    "query": "butter chicken",
+    "target_entity": "[DISH] Good'ol Butter Chicken Rice Bowl",
+    "expected_keyword": "butter chicken"
+  },
+  {
+    "query": "dal makhani",
+    "target_entity": "[DISH] Dal Makhani Rice Bowl",
+    "expected_keyword": "dal makhani"
+  },
+  {
+    "query": "palak paneer",
+    "target_entity": "[DISH] Palak Paneer",
+    "expected_keyword": "palak paneer"
+  },
+  {
+    "query": "shahi paneer",
+    "target_entity": "[DISH] Shahi Paneer - Everyday Thali",
+    "expected_keyword": "shahi paneer"
+  },
+  {
+    "query": "paneer tikka",
+    "target_entity": "[DISH] Paneer Tikka Masala",
+    "expected_keyword": "paneer tikka"
+  },
+  {
+    "query": "chicken tikka masala",
+    "target_entity": "[DISH] NH1 Chicken Tikka Masala [Masala Rice] Bowl",
+    "expected_keyword": "chicken tikka masala"
+  },
+  {
+    "query": "tandoori chicken",
+    "target_entity": "[DISH] Indian Tandoori Chicken Roll",
+    "expected_keyword": "tandoori chicken"
+  },
+  {
+    "query": "mutton rogan josh",
+    "target_entity": "[DISH] Mutton Rogan Josh",
+    "expected_keyword": "mutton rogan josh"
+  },
+  {
+    "query": "8'' tandoori chicken pizza",
+    "target_entity": "[DISH] 8'' Tandoori Chicken Pizza",
+    "expected_keyword": "8'' tandoori chicken pizza"
+  },
+  {
+    "query": "1 lachha paratha",
+    "target_entity": "[DISH] 1 Lachha Paratha",
+    "expected_keyword": "1 lachha paratha"
+  },
+  {
+    "query": "aloo pyaza paratha (with butter)",
+    "target_entity": "[DISH] ALoo Pyaza Paratha (With Butter)",
+    "expected_keyword": "aloo pyaza paratha (with butter)"
+  },
+  {
+    "query": "8\" peppy paneer pizza(qty 2) + 2 garlic bread stick",
+    "target_entity": "[DISH] 8\" Peppy Paneer Pizza(Qty 2) + 2 Garlic Bread Stick",
+    "expected_keyword": "8\" peppy paneer pizza(qty 2) + 2 garlic bread stick"
+  },
+  {
+    "query": "4 pc hot wings & medium fries",
+    "target_entity": "[DISH] 4 Pc Hot Wings & Medium Fries",
+    "expected_keyword": "4 pc hot wings & medium fries"
+  },
+  {
+    "query": "12'' pecorino pizza",
+    "target_entity": "[DISH] 12'' Pecorino Pizza",
+    "expected_keyword": "12'' pecorino pizza"
+  },
+  {
+    "query": "4pc desi ladoo",
+    "target_entity": "[DISH] 4pc Desi Ladoo",
+    "expected_keyword": "4pc desi ladoo"
+  },
+  {
+    "query": "aloo payaj paratha",
+    "target_entity": "[DISH] ALOO PAYAJ PARATHA",
+    "expected_keyword": "aloo payaj paratha"
+  },
+  {
+    "query": " chicken puff 1+1*",
+    "target_entity": "[DISH]  Chicken Puff 1+1*",
+    "expected_keyword": " chicken puff 1+1*"
+  },
+  {
+    "query": "2 x veg krisper burgers",
+    "target_entity": "[DISH] 2 X Veg Krisper Burgers",
+    "expected_keyword": "2 x veg krisper burgers"
+  },
+  {
+    "query": "aalo parota",
+    "target_entity": "[DISH] Aalo Parota",
+    "expected_keyword": "aalo parota"
+  },
+  {
+    "query": "aavoli fry",
+    "target_entity": "[DISH] Aavoli Fry",
+    "expected_keyword": "aavoli fry"
+  },
+  {
+    "query": "akhrot barfi.",
+    "target_entity": "[DISH] Akhrot Barfi.",
+    "expected_keyword": "akhrot barfi."
+  },
+  {
+    "query": "4pc dalda ladoo",
+    "target_entity": "[DISH] 4pc Dalda Ladoo",
+    "expected_keyword": "4pc dalda ladoo"
+  },
+  {
+    "query": "achayan beef roast",
+    "target_entity": "[DISH] Achayan Beef Roast",
+    "expected_keyword": "achayan beef roast"
+  },
+  {
+    "query": "achari mushroom",
+    "target_entity": "[DISH] Achari Mushroom",
+    "expected_keyword": "achari mushroom"
+  },
+  {
+    "query": "afghani tandoori chicken",
+    "target_entity": "[DISH] Afghani Tandoori Chicken",
+    "expected_keyword": "afghani tandoori chicken"
+  },
+  {
+    "query": "ajwain khari [3 pieces]",
+    "target_entity": "[DISH] Ajwain Khari [3 Pieces]",
+    "expected_keyword": "ajwain khari [3 pieces]"
+  },
+  {
+    "query": "2 premium non veg burgers + 2 beverages + fries",
+    "target_entity": "[DISH] 2 Premium Non Veg Burgers + 2 Beverages + Fries",
+    "expected_keyword": "2 premium non veg burgers + 2 beverages + fries"
+  },
+  {
+    "query": "7 up",
+    "target_entity": "[DISH] 7 Up",
+    "expected_keyword": "7 up"
+  },
+  {
+    "query": "2rumali roti with chicken tika masala",
+    "target_entity": "[DISH] 2rumali Roti With Chicken Tika Masala",
+    "expected_keyword": "2rumali roti with chicken tika masala"
+  },
+  {
+    "query": "1 kg dum aloo matka biryani + free dessert",
+    "target_entity": "[DISH] 1 KG Dum Aloo Matka Biryani + FREE Dessert",
+    "expected_keyword": "1 kg dum aloo matka biryani + free dessert"
+  },
+  {
+    "query": "6 pc chicken nuggets + fries (m) + piri piri spice mix",
+    "target_entity": "[DISH] 6 Pc Chicken Nuggets + Fries (M) + Piri Piri Spice Mix",
+    "expected_keyword": "6 pc chicken nuggets + fries (m) + piri piri spice mix"
+  },
+  {
+    "query": "al faham",
+    "target_entity": "[DISH] Al Faham",
+    "expected_keyword": "al faham"
+  },
+  {
+    "query": "2 paneer roll +2 afghani chaap roll+2 cold coffee.",
+    "target_entity": "[DISH] 2 Paneer Roll +2 Afghani Chaap Roll+2 Cold Coffee.",
+    "expected_keyword": "2 paneer roll +2 afghani chaap roll+2 cold coffee."
+  },
+  {
+    "query": "5 type sweet packet",
+    "target_entity": "[DISH] 5 Type SWEET PACKET",
+    "expected_keyword": "5 type sweet packet"
+  },
+  {
+    "query": "ahmedabad touch sandwich",
+    "target_entity": "[DISH] Ahmedabad Touch Sandwich",
+    "expected_keyword": "ahmedabad touch sandwich"
+  },
+  {
+    "query": "3 idiyappam + chicken stew",
+    "target_entity": "[DISH] 3 Idiyappam + Chicken Stew",
+    "expected_keyword": "3 idiyappam + chicken stew"
+  },
+  {
+    "query": "1 chicken roll + 1 chicken cutlet",
+    "target_entity": "[DISH] 1 Chicken roll + 1 Chicken Cutlet",
+    "expected_keyword": "1 chicken roll + 1 chicken cutlet"
+  },
+  {
+    "query": "(2 poori)",
+    "target_entity": "[DISH] (2 Poori)",
+    "expected_keyword": "(2 poori)"
+  }
+]

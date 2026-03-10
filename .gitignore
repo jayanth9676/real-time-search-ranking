@@ -1,0 +1,69 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*venv*/
+
+# Data and Models
+*.csv
+*.zip
+*.pt
+*.pth
+*.h5
+*.parquet
+*.db
+*.sqlite3
+data/
+v1/kaggle_data/
+v2/swiggy_dataset.zip
+v3/real_world_test/swiggy_kaggle/
+v3/real_world_test/zomato_menu_kaggle/
+kaggle_data/
+
+# Model Output / Predictions
+output/
+v1/output*/
+v2/models/
+v3/output/
+
+# Logs
+*.log
+*.txt
+
+# IDEs
+.idea/
+.vscode/
+
+# Internal GenAI tool files
+.kiro/
+opencode.json
+
+
+temp_plan.md
+initial_asessment_context.md
