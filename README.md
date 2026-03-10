@@ -1,4 +1,4 @@
-# Swiggy Real-Time Search Ranking
+# Real-Time Search Ranking
 
 This repository implements **SwiggyRanker**, a highly efficient and accurate real-time semantic search ranking model for food discovery apps like Swiggy. 
 
